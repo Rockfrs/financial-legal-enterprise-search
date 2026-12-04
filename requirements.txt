@@ -1,0 +1,28 @@
+# Core dependencies
+numpy
+scipy
+scikit-learn
+nltk
+pandas
+
+# IR and NLP
+rank-bm25
+sentence-transformers
+transformers
+torch
+
+# Cross-encoder re-ranking
+cross-encoder
+
+# CLIP for multimodal
+clip-by-openai
+
+# Evaluation
+tabulate
+
+# Data loading
+datasets
+
+# Jupyter
+jupyter
+ipython
